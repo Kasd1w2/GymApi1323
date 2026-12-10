@@ -1,5 +1,3 @@
--- 2. feladat: új táblák (lessons, memberlesson) + mintaadatok
--- Futtatás: phpMyAdmin > gymdb > SQL fül (az adatbazis.sql importálása UTÁN)
 USE `gymdb`;
 
 DROP TABLE IF EXISTS `memberlesson`;
